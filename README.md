@@ -37,6 +37,14 @@ Además, se incluirán recursos y conceptos básicos para el aprendizaje.
 - [Frameworks](frontend/frameworks.md)
 
 
+## Backend
+
+- [Servidores web](backend/servidores.md)
+- [Bases de datos](backend/bases-de-datos.md)
+- [API REST](backend/apis-rest.md)
+- [Seguridad web](backend/seguridad.md)
+
+
 ## Contribuciones
 
 Todas las contribuciones deberán ser revisadas antes de incorporarse al proyecto.
