@@ -28,3 +28,9 @@ Además, se incluirán recursos y conceptos básicos para el aprendizaje.
 
 \- \[Tecnologías actuales](introduccion/tecnologias-actuales.md)
 
+
+
+\## Contribuciones
+
+Las contribuciones al proyecto se realizarán desde ramas independientes.
+
