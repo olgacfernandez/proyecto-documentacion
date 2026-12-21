@@ -45,6 +45,12 @@ Además, se incluirán recursos y conceptos básicos para el aprendizaje.
 - [Seguridad web](backend/seguridad.md)
 
 
+## Recursos
+
+- [Herramientas de desarrollo web](recursos/herramientas.md)
+- [Glosario](recursos/glosario.md)
+
+
 ## Contribuciones
 
 Todas las contribuciones deberán ser revisadas antes de incorporarse al proyecto.
