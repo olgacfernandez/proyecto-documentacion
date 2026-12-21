@@ -26,3 +26,9 @@
 
 \- \[Glosario MDN](https://developer.mozilla.org/es/docs/Glossary)
 
+
+
+\- Merge: operación que integra los cambios de diferentes ramas.
+
+\- Conflicto: situación en la que Git no puede combinar automáticamente los cambios.
+
