@@ -1,6 +1,13 @@
+# Archivos temporales del sistema
 .DS_Store
 Thumbs.db
+
+# Archivos de copia de seguridad
 *~
 *.bak
+
+# Carpeta temporal
 /temp/
+
+# Archivos de registro
 *.log
