@@ -34,3 +34,5 @@ Además, se incluirán recursos y conceptos básicos para el aprendizaje.
 
 Todas las contribuciones deberán ser revisadas antes de incorporarse al proyecto.
 
+Las contribuciones al proyecto se realizarán desde ramas independientes.
+
